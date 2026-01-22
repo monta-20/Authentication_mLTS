@@ -1,0 +1,7 @@
+@BankAPI_HostAddress = https://localhost:7181
+
+GET {{BankAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{BankAPI_HostAddress}}/call-api
